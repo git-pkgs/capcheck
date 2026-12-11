@@ -2,7 +2,7 @@ module github.com/git-pkgs/capcheck
 
 go 1.27.0
 
-toolchain go1.27.1
+toolchain go1.27.5
 
 require (
 	github.com/google/capslock v0.3.4
